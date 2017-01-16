@@ -7,7 +7,7 @@
 
 **Steps to create a new task**
 
-1. **Junctions**: Run the [junctions-detector](https://github.com/oini/junction-detector) tile reduce script over the required bounding box. If only junctions between certain major/minor road types are required then set these in the [script](https://github.com/oini/junction-detector/blob/master/map.js#L10-L28). Check the resulting geojson for duplicates and clip to the required shapefile. Upload the geojson(s) to studio (might require breaking the file into smaller ones if size is above 5 MB; removing line breaks also helps reduce the size). Create/replace the tileset and add it the map the style.
+1. **Junctions**: Run the [junctions-detector](https://github.com/oini/junction-detector) tile reduce script over the required bounding box. If only junctions between certain major/minor road types are required then set these in the [script](https://github.com/oini/junction-detector/blob/master/map.js#L10-L28). Check the resulting geojson for duplicates and clip to the required shapefile. Upload the geojson(s) to studio (might require breaking the file into smaller ones if size is above 5 MB; removing line breaks also helps to reduce the file size). Create/replace the tileset and add it to the map style.
 
 2. **Reviews**: If stats need to be refreshed, create a new dataset, put it behind a proxy (instructions on dataset-api-proxy) and replace the url [here](https://github.com/mapbox/traffic-signals/blob/master/index.js#L382).
 
